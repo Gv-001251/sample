@@ -1,0 +1,41 @@
+# Node
+node_modules/
+.yarn/
+
+# Android
+/android/.gradle
+/android/build
+/android/app/build
+/android/app/.cxx
+/android/app/.externalNativeBuild
+/android/app/src/main/assets/devtools.js
+/android/app/src/main/res/crunch/
+/android/.idea
+
+# iOS
+/ios/build
+/ios/Pods
+/ios/.xcode.env.local
+
+# Xcode
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+*.xcworkspace/xcuserdata
+*.xcscmblueprint
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Metro
+.react/tmp
+.react-native/
+
+# misc
+*.iml
+*.log
+*.bak
+*~
